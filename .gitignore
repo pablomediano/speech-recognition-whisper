@@ -1,5 +1,5 @@
 .venv
-# Ignore model files
-model.safetensors
+# Ignore the checkpoint directory and the model file
+results/whisper-tiny-finetuned/checkpoint-200/
+results/whisper-tiny-finetuned/model.safetensors
 
-whisper-tiny-finetuned/
