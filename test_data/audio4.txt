@@ -1,0 +1,1 @@
+The Whisper model can transcribe audio recordings with high accuracy.

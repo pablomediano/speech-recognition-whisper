@@ -1,0 +1,1 @@
+Speech recognition systems convert spoken language into written text.

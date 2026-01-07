@@ -1,0 +1,1 @@
+Evaluating performance using word error rate is standard in speech recognition.
